@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Currency Converter</title>
-  <link rel="stylesheet" href="static/css/style.css">
+  <link rel="stylesheet" href="static/css/style.css?v=20261214">
   <link rel="icon" type="image/x-icon" href="public/logo.ico">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -45,6 +45,7 @@
 
       <!-- Result Display -->
       <div class="exchange-rate" id="exchange-rate">Getting exchange rate...</div>
+      <div class="rate-meta" id="rate-meta" role="status" aria-live="polite"></div>
     </div>
     <footer>
           <span> Created By  </span>
@@ -58,7 +59,10 @@
   </div>
   
 
-  <script src="static/js/country-list.js"></script>
-  <script src="static/js/script.js"></script>
+  <!-- ?v= is bumped by hand on each deploy: there is no build step, so this is
+       what stops a browser pairing an old script.js with a new country-list.js -->
+  <script src="static/js/country-list.js?v=20261214"></script>
+  <script src="static/js/rates-fallback.js?v=20261214"></script>
+  <script src="static/js/script.js?v=20261214"></script>
 </body>
 </html>

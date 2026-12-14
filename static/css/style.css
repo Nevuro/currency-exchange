@@ -113,6 +113,19 @@ body {
   border-radius: 6px;
   border: 1px solid #e9ecef;
 }
+.rate-meta {
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 8px 0 12px;
+  text-align: center;
+  color: #6b7280;
+  min-height: 17px;
+}
+
+.rate-meta-error {
+  color: #b91c1c;
+}
+
 footer {
   display: flex;
   justify-content: center;
